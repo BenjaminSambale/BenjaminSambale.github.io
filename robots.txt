@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://benjaminsambale.github.io/sitemap.xml
+Sitemap: https://sambale.be/sitemap.xml
